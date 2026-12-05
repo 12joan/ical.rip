@@ -840,11 +840,6 @@
     "@radix-ui/react-use-controllable-state" "1.3.1"
     "@radix-ui/react-use-size" "1.1.6"
 
-"@radix-ui/react-compose-refs@1.1.5":
-  version "1.1.5"
-  resolved "https://registry.yarnpkg.com/@radix-ui/react-compose-refs/-/react-compose-refs-1.1.5.tgz#883e642c5ec0ba393dd1bf586e7e772985770d87"
-  integrity sha512-+48PbAAbq3didjJxa+OaWY2ZwgAKsNiRGyeHKszblZMQ+kcpd9pAaT11cMkGEie0vsOi3QdeTE6d5Fe3Gn61kA==
-
 "@radix-ui/react-compose-refs@1.1.6":
   version "1.1.6"
   resolved "https://registry.yarnpkg.com/@radix-ui/react-compose-refs/-/react-compose-refs-1.1.6.tgz#dbeca1a039acc18f488a9495cfd23c5f21dcdc0c"
@@ -892,12 +887,12 @@
   dependencies:
     "@radix-ui/react-use-layout-effect" "1.1.5"
 
-"@radix-ui/react-label@^2.1.17":
-  version "2.1.17"
-  resolved "https://registry.yarnpkg.com/@radix-ui/react-label/-/react-label-2.1.17.tgz#d265df1535cff95b935fd2866aa40445d04d4857"
-  integrity sha512-xmj7MN/drx1oUAXkfiFIvyDmGNUIN/omGobvA5oAoNqu9zO2MkISYGZOkBcqSzs/UZXXwV+/3ACRE7q7mGcmkA==
+"@radix-ui/react-label@^2.1.18":
+  version "2.1.18"
+  resolved "https://registry.yarnpkg.com/@radix-ui/react-label/-/react-label-2.1.18.tgz#7d0540592a8fa0f625e984525753ac50eaf2301a"
+  integrity sha512-7b1yJjaGJ3qk0ifN6ZtmE2FP+26pS4wVoX0DyObfDlrXDOYa4KYLtffrKT0GDdp0JCFdkT9qqQHCVp8gey4Kdg==
   dependencies:
-    "@radix-ui/react-primitive" "2.2.0"
+    "@radix-ui/react-primitive" "2.2.1"
 
 "@radix-ui/react-popover@^1.3.2":
   version "1.3.2"
@@ -951,26 +946,12 @@
   dependencies:
     "@radix-ui/react-use-layout-effect" "1.1.5"
 
-"@radix-ui/react-primitive@2.2.0":
-  version "2.2.0"
-  resolved "https://registry.yarnpkg.com/@radix-ui/react-primitive/-/react-primitive-2.2.0.tgz#b29b6139dc8c0f87f39482a7d310f07e9f2da072"
-  integrity sha512-HCTSPMNqv55Qk0IX4geJbpyXazmqulcimwuyjxTkKi29v+QZbG2Zho9BnbBq4YS2PF+KlNb2CXoLz66uUmblkg==
-  dependencies:
-    "@radix-ui/react-slot" "1.5.0"
-
 "@radix-ui/react-primitive@2.2.1":
   version "2.2.1"
   resolved "https://registry.yarnpkg.com/@radix-ui/react-primitive/-/react-primitive-2.2.1.tgz#8b2b655a4848eb542a69bb988374fb5f37046068"
   integrity sha512-Sw+ipIMJ7xVkPaxzCUMklakKOMbxUIA1RCgVg4UhMnU9aRwBT78eevoRJAL9KwCC6wbuHcUu4Ay+nPsCwLYMoQ==
   dependencies:
     "@radix-ui/react-slot" "1.5.1"
-
-"@radix-ui/react-slot@1.5.0":
-  version "1.5.0"
-  resolved "https://registry.yarnpkg.com/@radix-ui/react-slot/-/react-slot-1.5.0.tgz#b105cfe8c4635fe8810ac9cb899f737da14a7150"
-  integrity sha512-tyYd9ddPXAysAbdbD9eYxgwpCSv6f3PncqVSNKQFSR5lcJVLz3cb/pANDoYrLiHBpXv7skortyUgGUWsYuPPFQ==
-  dependencies:
-    "@radix-ui/react-compose-refs" "1.1.5"
 
 "@radix-ui/react-slot@1.5.1", "@radix-ui/react-slot@^1.0.2":
   version "1.5.1"
