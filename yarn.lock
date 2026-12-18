@@ -2918,10 +2918,10 @@ human-signals@^2.1.0:
   resolved "https://registry.yarnpkg.com/human-signals/-/human-signals-2.1.0.tgz#dc91fcba42e4d06e4abaed33b3e7a3c02f514ea0"
   integrity sha512-B4FFZ6q/T2jhhksgkbEW3HBvWIfDW85snkQgawt07S7J5QXTk6BkNV+0yAeZrM5QpMAdYlocGoljn0sJ/WQkFw==
 
-ical-generator@^11.1.4:
-  version "11.1.4"
-  resolved "https://registry.yarnpkg.com/ical-generator/-/ical-generator-11.1.4.tgz#fa572f0fd3607cfa038c9464150512fb1736f803"
-  integrity sha512-mQRAdCWEroPJOG3j/xDom+AzG31bgplmGLIoGXG+mko26LB+80iexHsCnfoycvMldkaHMjW76E6aTFuGRG6JWQ==
+ical-generator@^11.1.5:
+  version "11.1.5"
+  resolved "https://registry.yarnpkg.com/ical-generator/-/ical-generator-11.1.5.tgz#53b3037aa98790f7968286450bd96b1e70669199"
+  integrity sha512-CWwZwkHyPQsXUzQBG7u5969UQ6f/rtzneMY1zBTW8kfcYunTRMELlMij0dodjsv1S7KpJ+BBVq3YcmokJ/xEtA==
 
 ignore@^5.2.0:
   version "5.2.4"
